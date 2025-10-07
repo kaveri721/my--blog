@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaveri - AI Enthusiast & Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>Kaveri</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-page="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-page="about">About</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <main id="home-page" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title typewriter" id="typewriter-text">heyyy</h1>
+                    <p class="hero-subtitle">Welcome to my digital journal where I share thoughts on AI, development, and technology.</p>
+                    <div class="hero-cta">
+                        <button class="btn btn--primary" id="explore-btn">Explore My Posts</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Posts Section -->
+        <section class="blog-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Latest Posts</h2>
+                    <p class="section-subtitle">Thoughts, ideas, and insights from my journey in technology</p>
+                </div>
+                <div class="blog-grid" id="blog-grid">
+                    <!-- Dynamic blog posts will be inserted here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- About Page -->
+    <main id="about-page" class="page">
+        <section class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-header">
+                        <h1 class="page-title">About Me</h1>
+                        <div class="about-intro">
+                            <h2 class="about-name">Hi, I'm Kaveri</h2>
+                            <h3 class="about-title">AI Enthusiast & Developer</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="about-details">
+                        <div class="about-text">
+                            <p>I'm passionate about artificial intelligence, machine learning, and web development. With a strong foundation in Python, JavaScript, and various ML frameworks, I enjoy building solutions that bridge the gap between cutting-edge AI research and practical applications.</p>
+                            
+                            <p>My journey in technology has been driven by curiosity and a desire to solve real-world problems through innovative solutions. Whether it's developing intelligent systems or creating user-friendly web applications, I'm always excited to take on new challenges.</p>
+                        </div>
+                        
+                        <div class="interests">
+                            <h4>My Interests</h4>
+                            <div class="interests-grid">
+                                <span class="interest-tag">Artificial Intelligence</span>
+                                <span class="interest-tag">Machine Learning</span>
+                                <span class="interest-tag">Web Development</span>
+                                <span class="interest-tag">Data Science</span>
+                                <span class="interest-tag">Software Engineering</span>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <h4>Connect With Me</h4>
+                            <div class="links">
+                                <a href="https://github.com/kaveri-dev" target="_blank" class="social-link">
+                                    <span>GitHub</span>
+                                </a>
+                                <a href="https://linkedin.com/in/kaveri-dev" target="_blank" class="social-link">
+                                    <span>LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Post Page -->
+    <main id="post-page" class="page">
+        <section class="post-section">
+            <div class="container">
+                <div class="post-content" id="post-content">
+                    <!-- Dynamic post content will be inserted here -->
+                </div>
+                <div class="post-navigation">
+                    <button class="btn btn--secondary" id="back-to-home">← Back to Home</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Kaveri. Built with passion for technology and design.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
